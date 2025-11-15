@@ -1,0 +1,5 @@
+{
+  "name": "ML Copilot",
+  "description": "An AI-powered assistant that generates a complete machine learning workflow, including code and explanations, based on your data and problem statement. It covers steps from project understanding to feature engineering.",
+  "requestFramePermissions": []
+}
